@@ -1,0 +1,898 @@
+/* 1. MQ1 */
+@media (min-width:1367px){
+
+    .footer{
+        width:100%;
+        padding:60px 10%;
+        background:#21145f;
+    }
+
+    .modulo-f1{
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        gap:40px;
+    }
+
+    .bloque-f11{
+        width:25%;
+    }
+
+    .contenido-f111{
+        display:flex;
+        justify-content:flex-start;
+        align-items:center;
+        gap:18px;
+    }
+
+    .link-f1111{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1112{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1113{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .icono-f1111{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1112{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1113{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .bloque-f12{
+        width:25%;
+        display:flex;
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .contenido-f121 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .contenido-f122 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .bloque-f13{
+        width:35%;
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .contenido-f131 img{
+        width:160px;
+        height:auto;
+        filter:brightness(0) invert(1);
+    }
+
+    .contenido-f132{
+        color:#d8d4ff;
+        font-size:15px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .contenido-f133{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .modulo-f2{
+        width:100%;
+        margin-top:40px;
+        padding-top:25px;
+        border-top:1px solid rgba(255,255,255,.2);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .contenido-f21{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+}
+
+/* 2. MQ2 */
+@media (min-width:1281px) and (max-width:1366px){
+
+    .footer{
+        width:100%;
+        padding:60px 10%;
+        background:#21145f;
+    }
+
+    .modulo-f1{
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        gap:40px;
+    }
+
+    .bloque-f11{
+        width:25%;
+    }
+
+    .contenido-f111{
+        display:flex;
+        justify-content:flex-start;
+        align-items:center;
+        gap:18px;
+    }
+
+    .link-f1111{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1112{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1113{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .icono-f1111{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1112{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1113{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .bloque-f12{
+        width:25%;
+        display:flex;
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .contenido-f121 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .contenido-f122 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .bloque-f13{
+        width:35%;
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .contenido-f131 img{
+        width:160px;
+        height:auto;
+        filter:brightness(0) invert(1);
+    }
+
+    .contenido-f132{
+        color:#d8d4ff;
+        font-size:15px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .contenido-f133{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .modulo-f2{
+        width:100%;
+        margin-top:40px;
+        padding-top:25px;
+        border-top:1px solid rgba(255,255,255,.2);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .contenido-f21{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+}
+
+/* 3. MQ3 */
+@media (min-width:1025px) and (max-width:1280px){
+
+    .footer{
+        width:100%;
+        padding:60px 10%;
+        background:#21145f;
+    }
+
+    .modulo-f1{
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        gap:40px;
+    }
+
+    .bloque-f11{
+        width:25%;
+    }
+
+    .contenido-f111{
+        display:flex;
+        justify-content:flex-start;
+        align-items:center;
+        gap:18px;
+    }
+
+    .link-f1111{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1112{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1113{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .icono-f1111{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1112{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1113{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .bloque-f12{
+        width:25%;
+        display:flex;
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .contenido-f121 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .contenido-f122 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .bloque-f13{
+        width:35%;
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .contenido-f131 img{
+        width:160px;
+        height:auto;
+        filter:brightness(0) invert(1);
+    }
+
+    .contenido-f132{
+        color:#d8d4ff;
+        font-size:15px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .modulo-f2{
+        width:100%;
+        margin-top:40px;
+        padding-top:25px;
+        border-top:1px solid rgba(255,255,255,.2);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .contenido-f21{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+}
+
+/* 4. MQ4 */
+@media (min-width:768px) and (max-width:1024px){
+
+    .footer{
+        width:100%;
+        padding:60px 10%;
+        background:#21145f;
+    }
+
+    .modulo-f1{
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        gap:40px;
+    }
+
+    .bloque-f11{
+        width:25%;
+    }
+
+    .contenido-f111{
+        display:flex;
+        justify-content:flex-start;
+        align-items:center;
+        gap:18px;
+    }
+
+    .link-f1111{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1112{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1113{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .icono-f1111{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1112{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1113{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .bloque-f12{
+        width:25%;
+        display:flex;
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .contenido-f121 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .contenido-f122 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .bloque-f13{
+        width:35%;
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .contenido-f131 img{
+        width:160px;
+        height:auto;
+        filter:brightness(0) invert(1);
+    }
+
+    .contenido-f132{
+        color:#d8d4ff;
+        font-size:15px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .contenido-f133{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .modulo-f2{
+        width:100%;
+        margin-top:40px;
+        padding-top:25px;
+        border-top:1px solid rgba(255,255,255,.2);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .contenido-f21{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+    .footer{
+        width:100%;
+        padding:50px 6%;
+        background:#21145f;
+    }
+
+    .modulo-f1{
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:35px;
+    }
+
+    .bloque-f11{
+        width:100%;
+    }
+
+    .contenido-f111{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        gap:18px;
+    }
+
+    .bloque-f12{
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:12px;
+    }
+
+    .bloque-f13{
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+        text-align:center;
+    }
+
+}
+
+/* 5. MQ5 */
+@media (min-width:481px) and (max-width:767px){
+
+    .footer{
+        width:100%;
+        padding:60px 10%;
+        background:#21145f;
+    }
+
+    .modulo-f1{
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        gap:40px;
+    }
+
+    .bloque-f11{
+        width:25%;
+    }
+
+    .contenido-f111{
+        display:flex;
+        justify-content:flex-start;
+        align-items:center;
+        gap:18px;
+    }
+
+    .link-f1111{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1112{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1113{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .icono-f1111{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1112{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1113{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .bloque-f12{
+        width:25%;
+        display:flex;
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .contenido-f121 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .contenido-f122 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .bloque-f13{
+        width:35%;
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .contenido-f131 img{
+        width:160px;
+        height:auto;
+        filter:brightness(0) invert(1);
+    }
+
+    .contenido-f132{
+        color:#d8d4ff;
+        font-size:15px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .contenido-f133{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .modulo-f2{
+        width:100%;
+        margin-top:40px;
+        padding-top:25px;
+        border-top:1px solid rgba(255,255,255,.2);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .contenido-f21{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+    .footer{
+        width:100%;
+        padding:50px 6%;
+        background:#21145f;
+    }
+
+    .modulo-f1{
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:35px;
+    }
+
+    .bloque-f11{
+        width:100%;
+    }
+
+    .contenido-f111{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        gap:18px;
+    }
+
+    .bloque-f12{
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:12px;
+    }
+
+    .bloque-f13{
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+        text-align:center;
+    }
+
+}
+
+/* 6. MQ6 */
+@media (min-width:320px) and (max-width:480px){
+
+    .footer{
+        width:100%;
+        padding:60px 10%;
+        background:#21145f;
+    }
+
+    .modulo-f1{
+        width:100%;
+        display:flex;
+        justify-content:space-between;
+        align-items:flex-start;
+        gap:40px;
+    }
+
+    .bloque-f11{
+        width:25%;
+    }
+
+    .contenido-f111{
+        display:flex;
+        justify-content:flex-start;
+        align-items:center;
+        gap:18px;
+    }
+
+    .link-f1111{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1112{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .link-f1113{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .icono-f1111{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1112{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .icono-f1113{
+        width:28px;
+        height:28px;
+        filter:brightness(0) invert(1);
+    }
+
+    .bloque-f12{
+        width:25%;
+        display:flex;
+        flex-direction:column;
+        gap:12px;
+    }
+
+    .contenido-f121 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .contenido-f122 a{
+        color:#ffffff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        text-decoration:none;
+    }
+
+    .bloque-f13{
+        width:35%;
+        display:flex;
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .contenido-f131 img{
+        width:160px;
+        height:auto;
+        filter:brightness(0) invert(1);
+    }
+
+    .contenido-f132{
+        color:#d8d4ff;
+        font-size:15px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .contenido-f133{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+        line-height:1.6;
+    }
+
+    .modulo-f2{
+        width:100%;
+        margin-top:40px;
+        padding-top:25px;
+        border-top:1px solid rgba(255,255,255,.2);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+    }
+
+    .contenido-f21{
+        color:#d8d4ff;
+        font-size:14px;
+        font-family:Arial, Helvetica, sans-serif;
+    }
+
+    .footer{
+        width:100%;
+        padding:50px 6%;
+        background:#21145f;
+    }
+
+    .modulo-f1{
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:35px;
+    }
+
+    .bloque-f11{
+        width:100%;
+    }
+
+    .contenido-f111{
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        gap:18px;
+    }
+
+    .bloque-f12{
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:12px;
+    }
+
+    .bloque-f13{
+        width:100%;
+        display:flex;
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+        text-align:center;
+    }
+
+}
