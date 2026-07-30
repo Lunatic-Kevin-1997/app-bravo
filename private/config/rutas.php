@@ -4,6 +4,7 @@ return [
     '' => ['Paginas', 'index'],
     'inicio' => ['Paginas', 'index'],
     'servicios' => ['Paginas', 'servicios'],
-    'contacto' => ['Paginas', 'contacto']
+    'contacto' => ['Paginas', 'contacto'],
+    'nosotros' => ['Paginas', 'nosotros']
 ];
 

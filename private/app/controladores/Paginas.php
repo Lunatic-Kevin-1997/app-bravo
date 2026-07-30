@@ -22,4 +22,13 @@ class Paginas extends Controlador{
         ];
         $this-> vista('paginas/contacto', $datos);
     }
+
+    public function nosotros(){
+        $datos = [
+            'titulo' => 'Nosotros',
+            'descripcion' => 'Conoce nuestra historia y nuestros valores'
+        ];
+
+        $this-> vista('paginas/nosotros', $datos);
+    }
 }
